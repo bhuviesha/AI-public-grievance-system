@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html, body {
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
